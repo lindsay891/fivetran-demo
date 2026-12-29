@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Opportunity | Sales</title>
+<style>
+:root{--blue:#0176d3;--blue-d:#014486;--ink:#181818;--muted:#5c5c5c;--line:#e5e5e5;--bg:#f3f3f3;--band:#b0c4df;--green:#2e844a;--green-bg:#cdefc4;--orange:#ff5d2d;--violet:#5b3cc4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;min-height:100vh}
+body:before{content:"";position:fixed;inset:0 0 auto 0;height:220px;background:var(--band);z-index:-1}
+button{font:inherit;cursor:pointer}
+.top{background:#fff;height:50px;display:flex;align-items:center;padding:0 14px;gap:12px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--blue-d);font-size:16px;min-width:180px}
+.brand i{width:30px;height:30px;border-radius:6px;background:var(--blue);display:grid;place-items:center;color:#fff;font-style:normal;font-weight:800}
+.search{flex:1;display:flex;justify-content:center}
+.search input{width:min(560px,100%);height:32px;border:1px solid #c9c9c9;border-radius:4px;padding:0 12px 0 34px;font:inherit;font-size:14px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23747474' stroke-width='2.5'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") 10px center no-repeat}
+.icons{display:flex;gap:6px;align-items:center}
+.ib{width:32px;height:32px;border-radius:50%;border:0;background:transparent;color:#747474;display:grid;place-items:center;font-size:16px}
+.ib:hover{background:#f3f3f3}
+.av{width:30px;height:30px;border-radius:50%;background:#706e6b;color:#fff;display:grid;place-items:center;font-size:12px;font-weight:700}
+nav{background:#fff;height:40px;display:flex;align-items:stretch;padding:0 14px;border-bottom:3px solid var(--blue);box-shadow:0 2px 2px rgba(0,0,0,.08)}
+.waffle{display:grid;grid-template-columns:repeat(3,4px);gap:3px;align-content:center;padding:0 12px 0 2px}
+.waffle span{width:4px;height:4px;border-radius:50%;background:#747474}
+.app{font-weight:700;font-size:17px;display:flex;align-items:center;padding-right:16px;border-right:1px solid var(--line);margin-right:4px}
+nav button{border:0;background:none;padding:0 14px;color:var(--ink);font-size:14px;border-bottom:3px solid transparent;margin-bottom:-3px;white-space:nowrap}
+nav button.on{border-bottom-color:var(--blue);font-weight:700;background:#f3f6fb}
+nav button:hover{background:#f3f3f3}
+.tabs{display:flex;overflow-x:auto}
+main{padding:12px;max-width:1500px;margin:0 auto}
+.card{background:#fff;border:1px solid #dddbda;border-radius:4px;box-shadow:0 2px 2px rgba(0,0,0,.1);margin-bottom:12px}
+.card-h{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.card-h h3{margin:0;font-size:15px}
+.card-b{padding:12px 16px}
+.ic{width:32px;height:32px;border-radius:4px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px;flex:none}
+.ic.opp{background:var(--orange)} .ic.y{background:var(--violet)} .ic.acc{background:#5867e8} .ic.task{background:#3ba755} .ic.ev{background:#cb65ff}
+.rh{padding:14px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.rh .lbl{font-size:13px;color:var(--muted)}
+.rh h1{margin:0;font-size:20px}
+.acts{margin-left:auto;display:flex;gap:0}
+.sbtn{border:1px solid #c9c9c9;background:#fff;color:var(--blue);padding:6px 14px;font-size:13px}
+.sbtn:first-child{border-radius:4px 0 0 4px}.sbtn:last-child{border-radius:0 4px 4px 0}.sbtn+.sbtn{border-left:0}
+.hl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px 24px;padding:0 16px 14px}
+.hl div span{display:block;font-size:12px;color:var(--muted)}
+.hl div b{font-weight:400;font-size:15px}
+.path{display:flex;align-items:center;gap:10px;padding:12px 16px}
+.chev{display:flex;flex:1;overflow-x:auto}
+.chev div{flex:1;min-width:110px;text-align:center;font-size:13px;padding:8px 6px;background:#ecebea;color:var(--ink);clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%,12px 50%);margin-right:-6px}
+.chev div:first-child{clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%);border-radius:16px 0 0 16px}
+.chev div.done{background:var(--green-bg);color:var(--green)}
+.chev div.cur{background:var(--blue-d);color:#fff;font-weight:700}
+.pbtn{background:var(--blue);color:#fff;border:0;border-radius:4px;padding:7px 14px;font-size:13px;white-space:nowrap}
+.cols{display:grid;grid-template-columns:minmax(0,2fr) minmax(320px,1fr);gap:12px;align-items:start}
+.subt{display:flex;border-bottom:1px solid var(--line);padding:0 16px}
+.subt button{border:0;background:none;padding:12px 12px;font-size:14px;border-bottom:3px solid transparent;color:var(--ink)}
+.subt button.on{border-bottom-color:var(--blue);font-weight:700}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.fields div{padding:8px 0;border-bottom:1px solid var(--line)}
+.fields span{display:block;font-size:12px;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-size:12px;color:var(--muted);font-weight:400;padding:8px;background:#fafaf9;border-bottom:1px solid var(--line);text-transform:uppercase;letter-spacing:.3px}
+td{padding:9px 8px;border-bottom:1px solid var(--line)}
+a.l{color:var(--blue);text-decoration:none;cursor:pointer}a.l:hover{text-decoration:underline}
+.tl div{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.tl small{display:block;color:var(--muted);font-size:12px}
+.badge{display:inline-block;font-size:12px;padding:2px 8px;border-radius:12px;background:#ecebea}
+.badge.g{background:var(--green-bg);color:#194e31}
+.hidden{display:none!important}
+.frame{height:min(70vh,740px);min-height:460px;position:relative;background:#fafaf9;border-top:1px solid var(--line)}
+.frame iframe{width:100%;height:100%;border:0;background:#fff}
+.ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:30px;color:var(--muted)}
+.ph div{max-width:520px}
+.fbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 16px;font-size:12px;color:var(--muted);flex-wrap:wrap}
+.modal{position:fixed;inset:0;background:rgba(8,7,7,.6);display:flex;align-items:center;justify-content:center;z-index:50;padding:16px}
+.mbox{background:#fff;border-radius:4px;width:min(620px,100%);overflow:hidden}
+.mbox h2{margin:0;padding:16px;font-size:18px;text-align:center;border-bottom:1px solid var(--line)}
+.mbody{padding:16px}
+.mbody label{display:block;font-size:12px;color:var(--muted);margin-top:10px}
+.mbody input{width:100%;height:32px;border:1px solid #c9c9c9;border-radius:4px;padding:0 10px;font:inherit;font-size:14px;margin-top:4px}
+.mfoot{background:#f3f3f3;padding:10px 16px;display:flex;justify-content:flex-end;gap:8px;border-top:1px solid var(--line)}
+footer{text-align:center;font-size:12px;color:var(--muted);padding:6px 0 20px}
+footer a{color:var(--blue);cursor:pointer}
+@media(max-width:1000px){.cols,.ylayout{grid-template-columns:1fr}.brand{min-width:0}}
+@media(max-width:600px){.fields{grid-template-columns:1fr}.search{display:none}.app{display:none}}
+
+.rec{grid-template-columns:minmax(0,1.35fr) minmax(400px,1fr)}
+.rec.wide{grid-template-columns:minmax(0,1fr) minmax(0,2.4fr)}
+.frame{height:min(62vh,640px);min-height:420px}
+.tl div div{display:block;border:0;padding:0}.tl div .ic{display:grid;place-items:center}
+.frame video{width:100%;height:100%;background:#000;display:block}
+@media(max-width:1000px){.rec,.rec.wide{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="brand"><i>P</i>Pipeline</div>
+  <div class="search"><input placeholder="Search..."></div>
+  <div class="icons">
+    <button class="ib" title="Favorites">★</button>
+    <button class="ib" title="Add">＋</button>
+    <button class="ib" title="Help">?</button>
+    <button class="ib" title="Coach link" onclick="openSettings()">⚙</button>
+    <button class="ib" title="Notifications">🔔</button>
+    <div class="av">DS</div>
+  </div>
+</div>
+<nav>
+  <div class="waffle"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="app">Sales</div>
+  <div class="tabs">
+    <button data-v="home" onclick="show('home')">Home</button>
+    <button data-v="opps" onclick="show('opps')">Opportunities</button>
+    <button data-v="rec" onclick="show('rec')" id="rectab"></button>
+    <button onclick="show('opps')">Accounts</button>
+    <button onclick="show('opps')">Contacts</button>
+    <button onclick="show('opps')">Reports</button>
+  </div>
+</nav>
+<main><section id="v-home"></section><section id="v-opps" class="hidden"></section><section id="v-rec" class="hidden"></section></main>
+<footer>Sample org for a Yoodli demo · fictional data · <a onclick="show('home')">Reset demo</a></footer>
+
+<div id="settings" class="modal hidden"><div class="mbox">
+  <h2>Coach link</h2>
+  <div class="mbody">
+    <div style="font-size:13px;color:var(--muted)">Paste the full Yoodli web embed code, a Yoodli link or a Loom link. It's saved in this browser.</div>
+    <label for="u-coach">Embed code or link</label><textarea id="u-coach" rows="4" style="width:100%;border:1px solid #c9c9c9;border-radius:4px;padding:8px 10px;font:inherit;font-size:14px;margin-top:4px" placeholder="&lt;iframe src=… or https://…"></textarea>
+  </div>
+  <div class="mfoot"><button class="sbtn" style="border-radius:4px" onclick="closeSettings()">Cancel</button><button class="pbtn" onclick="saveSettings()">Save</button></div>
+</div></div>
+
+<script>
+/* ===== EDIT THIS BLOCK FOR EACH PROSPECT. All data is fictional. ===== */
+const D={
+ initials:"DS", owner:"Demo Seller",
+ account:"Harborline Freight", deal:"Fivetran + dbt",
+ product:"Fivetran + dbt", type:"Existing dbt customer", source:"Existing customer", close:"3/31/2027",
+ stages:["Qualify","Discovery","Technical Review","Proposal","Negotiation","Closed"], stage:1,
+ next:"First call with Renee Calder, tomorrow at 10:00 AM",
+ event:["First call with Renee Calder","Tomorrow, 10:00 AM"],
+ contacts:[["Renee Calder","Director of Data Engineering","Primary Contact","(555) 014-2271"],["Owen Pratt","VP, Data and Analytics","Decision Maker","(555) 014-2290"],["Lena Ortiz","Analytics Engineering Lead","Influencer","(555) 014-2302"]],
+ activity:[["ev","First call with Renee Calder","Tomorrow, 10:00 AM · Upcoming"],["task","Prepare discovery questions","Due today"],["task","Research: team uses dbt and built its own pipelines","Completed"],["ev","Renee accepted the meeting invite","Last week"]],
+ others:[["Bayline Outfitters: Fivetran + dbt","Bayline Outfitters","Technical Review","4/15/2027"],["Westmark Foods: Data Integration","Westmark Foods","Proposal","2/27/2027"],["Cedar Valley Health: Fivetran + dbt","Cedar Valley Health","Qualify","6/30/2027"]]
+};
+/* ===== END OF EDIT BLOCK ===== */
+const NAME=D.account+": "+D.deal,KEY="yoodliCoachLink";
+let coach="";try{coach=localStorage.getItem(KEY)||""}catch(e){}
+const $=id=>document.getElementById(id);
+const esc=s=>s.replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;");
+function show(v){["home","opps","rec"].forEach(x=>$("v-"+x).classList.toggle("hidden",x!==v));document.querySelectorAll("nav .tabs button").forEach(b=>b.classList.toggle("on",b.dataset.v===v));if(v!=="rec")document.querySelectorAll("#coachframe video").forEach(x=>x.pause())}
+function sub(t){["details","related"].forEach(x=>{$("s-"+x).classList.toggle("hidden",x!==t);$("b-"+x).classList.toggle("on",x===t)})}
+function wide(){const w=$("reccols").classList.toggle("wide");$("widebtn").textContent=w?"Shrink":"Expand"}
+function openSettings(){$("u-coach").value=coach;$("settings").classList.remove("hidden")}
+function closeSettings(){$("settings").classList.add("hidden")}
+function saveSettings(){coach=$("u-coach").value.trim();try{localStorage.setItem(KEY,coach)}catch(e){}closeSettings();drawCoach()}
+function linkFrom(t){t=(t||"").trim();if(/<iframe/i.test(t)){const f=new DOMParser().parseFromString(t,"text/html").querySelector("iframe");return f?(f.getAttribute("src")||"").trim():""}return t}
+function drawCoach(){
+ let h;const u=linkFrom(coach).replace("loom.com/share/","loom.com/embed/");
+ if(/\.(mp4|webm|mov|m4v)$/i.test(u))h=`<video src="${esc(u)}" controls playsinline></video>`;
+ else if(/^https:\/\//i.test(u))h=`<iframe src="${esc(u)}" title="Yoodli Coach" allow="camera *; microphone *; display-capture *; clipboard-read *; clipboard-write *; fullscreen *; autoplay *" allowfullscreen></iframe>`;
+ else h=`<div class="ph"><div><div class="ic y" style="width:44px;height:44px;margin:0 auto 10px;font-size:20px">Y</div><b style="color:var(--ink)">Your coach is ready when you are</b><p>Add a Coach link or a recording with the ⚙ icon in the top bar.</p></div></div>`;
+ $("coachframe").innerHTML=h}
+const row=(o,i,own)=>`<tr><td>${i===0?`<a class="l" onclick="show('rec')">${o[0]}</a>`:o[0]}</td>${own?`<td>${o[1]}</td>`:""}<td>${o[2]}</td><td>${o[3]}</td>${own?`<td>${D.owner}</td>`:""}</tr>`;
+const OPPS=[[NAME,D.account,D.stages[D.stage],D.close],...D.others];
+document.querySelector(".av").textContent=D.initials;$("rectab").textContent=D.account;document.title=NAME+" | Sales";
+$("v-home").innerHTML=`<div class="cols"><div class="card"><div class="card-h"><div class="ic opp">O</div><h3>My Open Opportunities</h3></div><div class="card-b" style="overflow-x:auto"><table><tr><th>Opportunity Name</th><th>Stage</th><th>Close Date</th></tr>${OPPS.map((o,i)=>row(o,i)).join("")}</table></div></div>
+ <div class="card"><div class="card-h"><div class="ic ev">E</div><h3>Upcoming Events</h3></div><div class="card-b tl"><div><div><b><a class="l" onclick="show('rec')">${D.event[0]}</a></b><small>${D.event[1]} · ${D.account}</small></div></div></div></div></div>`;
+$("v-opps").innerHTML=`<div class="card"><div class="card-h"><div class="ic opp">O</div><h3>My Opportunities</h3></div><div class="card-b" style="overflow-x:auto"><table><tr><th>Opportunity Name</th><th>Account Name</th><th>Stage</th><th>Close Date</th><th>Owner</th></tr>${OPPS.map((o,i)=>row(o,i,1)).join("")}</table></div></div>`;
+$("v-rec").innerHTML=`<div class="card"><div class="rh"><div class="ic opp">O</div><div><div class="lbl">Opportunity</div><h1>${NAME}</h1></div><div class="acts"><button class="sbtn">Follow</button><button class="sbtn">New Event</button><button class="sbtn">Edit</button></div></div>
+ <div class="hl"><div><span>Account Name</span><b>${D.account}</b></div><div><span>Close Date</span><b>${D.close}</b></div><div><span>Stage</span><b>${D.stages[D.stage]}</b></div><div><span>Next Step</span><b>${D.next}</b></div></div></div>
+ <div class="card"><div class="path"><div class="chev">${D.stages.map((x,i)=>`<div class="${i<D.stage?"done":i===D.stage?"cur":""}">${i<D.stage?"✓ ":""}${x}</div>`).join("")}</div><button class="pbtn">Mark Stage as Complete</button></div></div>
+ <div class="cols rec" id="reccols"><div>
+  <div class="card"><div class="subt"><button id="b-details" class="on" onclick="sub('details')">Details</button><button id="b-related" onclick="sub('related')">Contacts</button></div><div class="card-b">
+   <div id="s-details" class="fields"><div><span>Opportunity Name</span>${NAME}</div><div><span>Opportunity Owner</span>${D.owner}</div><div><span>Type</span>${D.type}</div><div><span>Product Interest</span>${D.product}</div><div><span>Lead Source</span>${D.source}</div><div><span>Primary Contact</span>${D.contacts[0][0]}, ${D.contacts[0][1]}</div></div>
+   <div id="s-related" class="hidden" style="overflow-x:auto"><table><tr><th>Name</th><th>Title</th><th>Role</th><th>Phone</th></tr>${D.contacts.map(c=>`<tr>${c.map(x=>`<td>${x}</td>`).join("")}</tr>`).join("")}</table></div></div></div>
+  <div class="card"><div class="card-h"><h3>Activity</h3></div><div class="card-b tl">${D.activity.map(a=>`<div><div class="ic ${a[0]}" style="width:24px;height:24px;font-size:11px">${a[0]==="ev"?"E":"T"}</div><div>${a[1]}<small>${a[2]}</small></div></div>`).join("")}</div></div></div>
+  <div class="card"><div class="card-h"><div class="ic y">Y</div><div><h3>Yoodli Coach</h3><div style="font-size:13px;color:var(--muted)">Practice for your next conversation</div></div><button class="sbtn" id="widebtn" style="border-radius:4px;margin-left:auto" onclick="wide()">Expand</button></div>
+   <div class="frame" id="coachframe"></div><div class="fbar"><span>Powered by Yoodli</span></div></div></div>`;
+drawCoach();show("home");
+</script>
+</body>
+</html>
